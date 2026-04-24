@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IES EL CAMINAS</title>
+
+    <meta property="og:title" content="Estudios - IES El Caminàs">
+    <meta property="og:description" content="Ciclos Formativos de Grado Superior que se imparten en IES El Caminàs.">
+    <meta property="og:image" content="imagenes/ieselcaminas.jpeg">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="/imagenes/ieselcaminas.jpeg">
+</head>
+
+<body>
+
+    <header>
+        <h1>Nuestra Oferta Educativa</h1>
+    </header>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Centro</a></li>
+            <li><a href="estudios.html">Estudios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Hora</th>
+                    <th>Lunes</th>
+                    <th>Martes</th>
+                    <th>Miércoles</th>
+                    <th>Jueves</th>
+                    <th>Viernes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>08:00 - 09:00</td>
+                    <td>Programacion</td>
+                    <td>Empresa</td>
+                    <td>Lenguajes de Marca</td>
+                    <td>Entornos de desarrollo</td>
+                    <td>Ingles</td>
+                </tr>
+                <tr>
+                    <td>09:00 - 10:00</td>
+                    <td>Entornos de desarrolo</td>
+                    <td>Base de datos</td>
+                    <td>Base de datos</td>
+                    <td>Base de datos</td>
+                    <td>Ingles</td>
+                </tr>
+                <tr>
+                    <td>10:00 - 10:30</td>
+                    <td colspan="5" style="text-align:center; background-color:#ffe8e8;">Recreo</td>
+                </tr>
+                <tr>
+                    <td>10:30 - 11:30</td>
+                    <td>Programacion</td>
+                    <td rowspan="2" style="background-color:#f8f8f8;">Redes y sistemas</td>
+                    <td>Entornos de desarrollo</td>
+                    <td>Proyecto intermodular</td>
+                    <td>Empresa</td>
+                </tr>
+                <tr>
+                    <td>11:30 - 12:30</td>
+                    <td>Ingles</td>
+                    <td>Base de datos</td>
+                    <td>Programacion</td>
+                    <td>Programacion</td>
+                </tr>
+                <tr>
+                    <td>12:30 - 13:30</td>
+                    <td colspan="2" style="text-align:center; background-color:#f2f2f2;"> Proyecto Intermodular </td>
+                    <td>Lenguaje de Marcas</td>
+                    <td>Base de datos</td>
+                    <td>Base de datos</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="6" style="text-align:center; background-color:#ddd;"> Horario provisional </td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <section class="ciclos">
+            <h2>Ciclos Formativos de Grado Superior</h2>
+            <details>
+                <summary>Desarrollo de Aplicaciones Web</summary>
+                <p>Este ciclo forma profesionales capaces de desarrollar aplicaciones web, incluyendo front-end,
+                    back-end y bases de datos. Se aprende HTML, CSS, JavaScript, frameworks y gestión de proyectos.</p>
+                <p>Duración: 2 años Modalidad: Presencial</p>
+            </details>
+
+            <details>
+                <summary>Desarrollo de Aplicaciones Multiplataforma</summary>
+                <p>El objetivo es crear aplicaciones para distintos sistemas operativos y dispositivos. Se trabajan
+                    lenguajes como Java, Kotlin y C#, y se enseña integración con bases de datos y servicios en la nube.</p>
+                <p>Duración: 2 años Modalidad: Presencial</p>
+            </details>
+
+            <details>
+                <summary>Administración de Sistemas Informáticos en Red</summary>
+                <p>Se centra en la instalación, configuración y mantenimiento de redes y servidores. Los estudiantes
+                    aprenden seguridad, virtualización, administración de sistemas Windows y Linux, y servicios de red.</p>
+                <p>Duración: 2 años Modalidad: Presencial</p>
+            </details>
+
+            <details>
+                <summary>Desarrollo y Fabricación de Productos Cerámicos</summary>
+                <p>Este ciclo combina diseño y producción de objetos cerámicos. Incluye técnicas de modelado, esmaltado,
+                    horneado y control de calidad, además de dibujo técnico y materiales.</p>
+                <p>Duración: 2 años Modalidad: Presencial</p>
+            </details>
+
+            <details>
+                <summary>Comercio Internacional</summary>
+                <p>Forma profesionales capaces de gestionar operaciones comerciales internacionales, logística,
+                    transporte, documentación aduanera y marketing global. Se estudian idiomas y legislación comercial.</p>
+                <p>Duración: 2 años Modalidad: Presencial</p>
+            </details>
+        </section>
+
+        <section class="canvas-logo">
+            <h2>IES El Caminàs</h2>
+            <canvas width="300" height="200"></canvas>
+        </section>
+
+        <script>
+            // Seleccionamos el canvas dentro de la sección con la clase
+            const canvas = document.querySelector('.canvas-logo canvas');
+            const ctx = canvas.getContext('2d');
+
+            // Colores inspirados en el logo
+            const azul = "#0077CC";
+            const blanco = "#FFFFFF";
+            const verde = "#66BB33";
+
+            // Fondo azul
+            ctx.fillStyle = azul;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Curva blanca
+            ctx.beginPath();
+            ctx.moveTo(0, 100);
+            ctx.quadraticCurveTo(0, 0, 300, 60);
+            ctx.lineTo(300, 200);
+            ctx.lineTo(0, 200);
+            ctx.closePath();
+            ctx.fillStyle = blanco;
+            ctx.fill();
+
+            // Franja verde en la parte inferior
+            ctx.fillStyle = verde;
+            ctx.fillRect(0, 140, 300, 60);
+
+            // Texto “IES” y “El Caminàs”
+            ctx.fillStyle = azul;
+            ctx.font = "bold 32px Arial";
+            ctx.textAlign = "center";
+            ctx.fillText(150, 70);
+
+            ctx.font = "24px Arial";
+            ctx.fillText(150, 100);
+        </script>
+        <footer>
+            <p>&copy; 2026 IES El Caminàs</p>
+        </footer>
+</body>
+</html>

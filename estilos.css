@@ -1,0 +1,258 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.ciclos details {
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.ciclos details summary {
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+.ciclos details summary:hover {
+    color: #1a5cb8;
+}
+
+.ciclos details p {
+    margin: 5px 0;
+    line-height: 1.4;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #222222;
+    line-height: 1.6;
+}
+
+
+.pantalla {
+    display: grid;
+    grid-template-areas:
+        "header"
+        "nav"
+        "main"
+        "footer";
+    grid-template-rows: auto auto 1fr auto;
+    min-height: 100vh;
+}
+
+header {
+    grid-area: header;
+}
+
+nav {
+    grid-area: nav;
+}
+
+main {
+    grid-area: main;
+}
+
+footer {
+    grid-area: footer;
+}
+
+
+.hero {
+    position: relative;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+    background-image: url('/imagenes/fotoieselcaminas.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom: 3px solid #e0e0e0;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 0;
+}
+
+.hero .logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 200px;
+    height: auto;
+    z-index: 1;
+    position: absolute;
+}
+
+.hero .logo-generalitat {
+    position: absolute;
+    top: 20px;
+    left: 250px;
+    width: 100px;
+    height: auto;
+    z-index: 1;
+    position: absolute;
+
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    background-color: white;
+    border-bottom: 2px solid #e0e0e0;
+    padding: 1rem;
+    text-align: center;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: bold;
+    padding: 0.5rem;
+    display: block;
+}
+
+.menu a:hover {
+    background-color: #e0e0e0;
+    border-radius: 4px;
+}
+
+.menu a:focus {
+    outline: 2px solid #bdbdbd;
+}
+
+main {
+    display: block;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem;
+    background-color: white;
+}
+
+section {
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+section.noticias {
+    padding: 20px;
+}
+
+section.noticias h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+section.noticias article ol {
+    padding-left: 40px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+section.noticias article ol li {
+    margin-bottom: 8px;
+}
+
+article {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+}
+
+article header {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+h2 {
+    color: #333333;
+    margin-bottom: 0.8rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th {
+    background-color: #333333;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #e0e0e0;
+    padding: 0.6rem;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+footer {
+    background-color: white;
+    border-top: 2px solid #e0e0e0;
+    text-align: center;
+    padding: 1rem;
+    color: #333333;
+}
+
+.canvas-logo {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.canvas-logo h2 {
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    color: #0077CC;
+    margin-bottom: 15px;
+}
+
+.canvas-logo canvas {
+    border: 1px solid #ccc;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+
+    .menu {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    main {
+        grid-template-columns: 2fr 1fr;
+    }
+
+}
